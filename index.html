@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light dark" />
-<meta name="description" content="Free age calculator with birthday countdown, leap year checker and day of the week finder: find your exact age in years, months and days, total days lived, zodiac sign and birthstone, plus in-depth guides to leap years, zodiac signs and age milestones. Runs entirely in your browser — nothing you enter is sent or stored." />
+<meta name="description" content="Free age calculator with birthday countdown, age difference, days between dates, generation finder, week number, leap year checker and day of the week finder. Find exact age in years, months and days, plus in-depth guides to age eligibility in India, school cut-off dates, government-form age rules and how age is counted around the world. Runs entirely in your browser — nothing you enter is sent or stored." />
 <link rel="icon" href="data:," />
 <title>Age Calculator — Exact Age in Years, Months &amp; Days</title>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -28,7 +28,7 @@
   "mainEntity": [
     { "@type": "Question", "name": "How is age calculated?", "acceptedAnswer": { "@type": "Answer", "text": "Age is the time between your date of birth and today (or another date you choose), counted in completed years, then completed months, then remaining days, with leap years and month lengths taken into account." } },
     { "@type": "Question", "name": "Is my date of birth sent or stored anywhere?", "acceptedAnswer": { "@type": "Answer", "text": "No. The calculation runs entirely in your browser. Your date of birth is never sent to a server or stored." } },
-    { "@type": "Question", "name": "What happens if I was born on 29 February?", "acceptedAnswer": { "@type": "Answer", "text": "Your age still increases once a year. For both the age calculation and the next-birthday countdown, this calculator uses 28 February in years that are not leap years, and counts each 29 February you have lived through as a leap day." } },
+    { "@type": "Question", "name": "What if I was born on 29 February?", "acceptedAnswer": { "@type": "Answer", "text": "Your age still increases once a year. For both the age calculation and the next-birthday countdown, this calculator uses 28 February in years that are not leap years, and counts each 29 February you have lived through as a leap day." } },
     { "@type": "Question", "name": "Can I calculate my age on a past or future date?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Use the 'Age on a date' tab, enter your date of birth and the date you want, and the calculator shows how old you were or will be on that date." } },
     { "@type": "Question", "name": "Why does my age differ from another calculator?", "acceptedAnswer": { "@type": "Answer", "text": "Most differences come from the reference date or time zone: a calculator using UTC while it is still yesterday (or already tomorrow) where you are can be a day out. Others divide total days by 365.25, which gives an approximation rather than a calendar age. This calculator uses your device's local date and real calendar arithmetic." } },
     { "@type": "Question", "name": "Is this accurate enough for official documents?", "acceptedAnswer": { "@type": "Answer", "text": "For everyday use, yes — the arithmetic follows the standard calendar method. For passports, benefits, school admission or any legal purpose, always use the age stated on the official document or by the issuing authority, as their rules on cut-off dates can differ." } },
@@ -39,7 +39,17 @@
     { "@type": "Question", "name": "How do I find the day of the week for any date?", "acceptedAnswer": { "@type": "Answer", "text": "Use the Day of the week finder in the More date tools section. Enter any date from 1 January 1900 onwards and it shows the weekday that date fell or falls on, with the date written out in full. For example, 1 January 2000 was a Saturday." } },
     { "@type": "Question", "name": "What is the difference between calendar age and decimal age?", "acceptedAnswer": { "@type": "Answer", "text": "Calendar age is your age counted in completed years, months and days — for example, 26 years, 10 months and 2 days — using real month lengths and leap years. Decimal age divides your total days lived by 365.25 to give a single number such as 26.84 years. Decimal age is useful for charts and averages, but calendar age is the age used on forms and in everyday life." } },
     { "@type": "Question", "name": "Can I use this calculator on my phone?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. The site is designed to work on phones, tablets and computers. All tools — the age calculator, birthday countdown, leap year checker and day of the week finder — work in a mobile browser with no app to install and no sign-up." } },
-    { "@type": "Question", "name": "What age milestones does the calculator show?", "acceptedAnswer": { "@type": "Answer", "text": "After you calculate your age, the result shows your next milestone birthday from this list: 18, 21, 25, 30, 40, 50, 60, 65, 70, 75, 80, 90 and 100 years, with the date it falls on. The guide to age milestones around the world explains what those ages mean in different countries." } }
+    { "@type": "Question", "name": "What age milestones does the calculator show?", "acceptedAnswer": { "@type": "Answer", "text": "After you calculate your age, the result shows your next milestone birthday from this list: 18, 21, 25, 30, 40, 50, 60, 65, 70, 75, 80, 90 and 100 years, with the date it falls on. The guide to age milestones around the world explains what those ages mean in different countries." } },
+    {"@type": "Question", "name": "How do I calculate the age difference between two people?", "acceptedAnswer": {"@type": "Answer", "text": "Use the Age difference calculator in the More date tools section. Enter both dates of birth and it shows who is older and the exact gap in years, months and days, plus the total number of days between the two birth dates. The gap never changes as both people grow older."}},
+    {"@type": "Question", "name": "How many days are there between two dates?", "acceptedAnswer": {"@type": "Answer", "text": "Use the Days between dates calculator in the More date tools section. It gives the plain difference in days, the inclusive count with both the first and last day included, complete weeks, and the number of Monday-to-Friday weekdays inside the range. For example, 1 January 2026 to 31 January 2026 is 30 days apart, or 31 days counted inclusively."}},
+    {"@type": "Question", "name": "What is the difference between inclusive and exclusive day counting?", "acceptedAnswer": {"@type": "Answer", "text": "Exclusive counting measures the distance between two dates: from 1 January to 2 January is 1 day. Inclusive counting counts both endpoints as well: the same span is 2 days. Hotels, event organisers and some contracts count inclusively, while countdowns and deadlines usually use the plain difference. The Days between dates tool shows both so you can pick the one your situation needs."}},
+    {"@type": "Question", "name": "Which generation am I if I was born in 1995?", "acceptedAnswer": {"@type": "Answer", "text": "Someone born in 1995 is generally classed as a Millennial, using the commonly published range of 1981 to 1996. Generation Z is usually counted from 1997. Boundaries vary slightly between researchers, so people born within a year of a border may see both labels used. The Generation finder in the More date tools section shows the range it uses."}},
+    {"@type": "Question", "name": "What are the generation year ranges?", "acceptedAnswer": {"@type": "Answer", "text": "The ranges most commonly published are: Silent Generation 1928–1945, Baby Boomers 1946–1964, Generation X 1965–1980, Millennials 1981–1996, Generation Z 1997–2012, Generation Alpha from about 2013, and Generation Beta from about 2025. These are social labels, not official categories, and different researchers shift the borders by a year or two."}},
+    {"@type": "Question", "name": "How do I find the week number of a date?", "acceptedAnswer": {"@type": "Answer", "text": "Use the Week number finder in the More date tools section. It uses the ISO system, where weeks run Monday to Sunday and week 1 contains the first Thursday of the year. Because of that rule, 1 January 2021 falls in ISO week 53 of 2020. The tool also shows the day number within the year and the calendar quarter."}},
+    {"@type": "Question", "name": "What is the legal age for voting and driving in India?", "acceptedAnswer": {"@type": "Answer", "text": "Voting age in India is 18, judged against the electoral roll qualifying dates. For driving, a licence for a gearless motorcycle up to 50cc is possible at 16, geared two-wheelers and cars at 18, and transport vehicles at 20, each with tests and documents. The guide to age eligibility in India on this page lists the main age thresholds, but always confirm the current rule with the issuing authority."}},
+    {"@type": "Question", "name": "What does 'age as on 1 January' mean on a government form?", "acceptedAnswer": {"@type": "Answer", "text": "It means your completed age is calculated on that exact cut-off date, not on the day you apply or sit the exam. If you turn 18 one day after the cut-off, you are still 17 for that application. Many notifications also give a date-of-birth window, which is the clearest test: your birth date must fall inside it. Use the Age on a date tab to check your completed age on any cut-off date."}},
+    {"@type": "Question", "name": "What age should a child be for Class 1 admission in India?", "acceptedAnswer": {"@type": "Answer", "text": "The National Education Policy recommends Class 1 at age 6, but the actual cut-off date is set by states, boards and schools — commonly 31 March or 1 April of the admission year, sometimes later. A child must usually have completed 6 years on that cut-off date. Check the school's written admission policy, then calculate your child's completed age on its cut-off date with the Age on a date tab."}},
+    {"@type": "Question", "name": "Why was Korean age different from international age?", "acceptedAnswer": {"@type": "Answer", "text": "Traditional Korean age counted a baby as one year old at birth and added a year to everyone on 1 January, so it ran one or two years ahead of completed-years age. South Korea standardised on international age — completed years since birth — for official and legal purposes in June 2023, though the traditional count is still heard in everyday conversation."}}
   ]
 }
 </script>
@@ -245,6 +255,9 @@
   .guide-toc li{margin:0}
   .guide-toc a{display:inline-block;font-size:14px;font-weight:700;text-decoration:none;background:var(--bg-soft);border:1px solid var(--line);border-radius:999px;padding:7px 13px;color:var(--ink)}
   .guide-toc a:hover{border-color:var(--ink-faint)}
+  .tool-fields.pair{grid-template-columns:1fr}
+  @media (min-width:640px){.tool-fields.pair{grid-template-columns:1fr 1fr}}
+  .tool-note{font-size:15px;color:var(--ink-soft);margin-top:14px}
   .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 </style>
 <!-- Google AdSense -->
@@ -503,8 +516,17 @@
   <!-- MORE DATE TOOLS -->
   <section class="block" id="tools">
     <p class="section-kicker">More date tools</p>
-    <h2>Three more ways to work with dates</h2>
-    <p>The main calculator answers &ldquo;how old am I?&rdquo; These three tools answer the questions that usually come next: how long until my birthday, is this year a leap year, and what day of the week was that date? They use exactly the same calendar maths — real month lengths, the Gregorian leap year rules, and the 29 February → 28 February convention for birthdays in non-leap years.</p>
+    <h2>Seven more ways to work with dates</h2>
+    <p>The main calculator answers &ldquo;how old am I?&rdquo; These seven tools answer the questions that usually come next: how long until a birthday, whether a year is a leap year, what weekday a date fell on, how far apart two people&rsquo;s ages are, how many days sit between two dates, which generation a birth year belongs to, and which week of the year a date is in. They use exactly the same calendar maths — real month lengths, the Gregorian leap year rules, and the 29 February → 28 February convention for birthdays in non-leap years.</p>
+    <ul class="guide-toc" aria-label="Date tools on this page">
+      <li><a href="#tool-birthday">Birthday countdown</a></li>
+      <li><a href="#tool-leap">Leap year checker</a></li>
+      <li><a href="#tool-weekday">Day of the week finder</a></li>
+      <li><a href="#tool-age-difference">Age difference calculator</a></li>
+      <li><a href="#tool-days-between">Days between dates</a></li>
+      <li><a href="#tool-generation">Generation finder</a></li>
+      <li><a href="#tool-week-number">Week number finder</a></li>
+    </ul>
 
     <div class="tools-grid">
       <!-- BIRTHDAY COUNTDOWN -->
@@ -577,6 +599,106 @@
           <p id="weekdayFull"></p>
         </div>
       </div>
+
+      <!-- AGE DIFFERENCE CALCULATOR -->
+      <div class="tool-card" id="tool-age-difference">
+        <h3>Age difference calculator</h3>
+        <p class="hint">Compare two dates of birth to find who is older and the exact gap between them in years, months and days. This is useful for siblings, partners, classmates, teammates and anyone checking whether two people fall inside an age band for a class, sport or scheme. For example, someone born on 1 January 2000 is 7 months and 14 days older than someone born on 15 August 2000 — a gap of 227 days in total.</p>
+        <form id="ageDiffForm" novalidate>
+          <div class="tool-fields pair">
+            <div>
+              <label for="ageDiffDob1">First person&rsquo;s date of birth</label>
+              <input type="date" id="ageDiffDob1" min="1900-01-01" required />
+            </div>
+            <div>
+              <label for="ageDiffDob2">Second person&rsquo;s date of birth</label>
+              <input type="date" id="ageDiffDob2" min="1900-01-01" required />
+            </div>
+          </div>
+          <p class="error" id="ageDiffError" role="alert"></p>
+          <div class="actions">
+            <button class="btn btn-primary" type="submit">Calculate age difference</button>
+          </div>
+        </form>
+        <div class="tool-result" id="ageDiffResult" aria-live="polite">
+          <p class="weekday-big" id="ageDiffHeadline">—</p>
+          <p id="ageDiffDetail"></p>
+          <p class="tool-note">The gap is a fixed number of days, so it never changes as both people grow older. What does change is how large that gap feels: seven months is a big difference between babies, a small one between adults, and almost invisible by retirement age.</p>
+        </div>
+      </div>
+
+      <!-- DAYS BETWEEN DATES -->
+      <div class="tool-card" id="tool-days-between">
+        <h3>Days between dates calculator</h3>
+        <p class="hint">Count the days between any two dates — for a countdown, a deadline, a contract, a school term or the length of a trip. The result shows the plain difference, the inclusive count (both the first and last day counted, as hotels and event organisers often do), complete weeks, and how many Monday-to-Friday weekdays fall inside the range. For example, 1 January 2026 to 31 January 2026 is a difference of 30 days, or 31 days counted inclusively, containing 22 weekdays.</p>
+        <form id="daysBetweenForm" novalidate>
+          <div class="tool-fields pair">
+            <div>
+              <label for="daysStart">Start date</label>
+              <input type="date" id="daysStart" min="1900-01-01" required />
+            </div>
+            <div>
+              <label for="daysEnd">End date</label>
+              <input type="date" id="daysEnd" min="1900-01-01" required />
+            </div>
+          </div>
+          <p class="error" id="daysBetweenError" role="alert"></p>
+          <div class="actions">
+            <button class="btn btn-primary" type="submit">Count the days</button>
+          </div>
+        </form>
+        <div class="tool-result" id="daysBetweenResult" aria-live="polite">
+          <p class="weekday-big" id="daysBetweenHeadline">—</p>
+          <p id="daysBetweenDetail"></p>
+          <p class="tool-note">If the end date is earlier than the start date, the tool still counts the distance between them and tells you the order was reversed. Public holidays are not subtracted from the weekday count, because holidays differ by country, state and employer — treat the weekday figure as a planning number, then remove your local holidays.</p>
+        </div>
+      </div>
+
+      <!-- GENERATION FINDER -->
+      <div class="tool-card" id="tool-generation">
+        <h3>Generation finder</h3>
+        <p class="hint">Enter a date of birth to see which named generation that birth year belongs to — Silent Generation, Baby Boomer, Generation X, Millennial, Generation Z, Generation Alpha or Generation Beta. Generation labels are social shorthand, not science: researchers disagree about the exact boundary years, so this tool uses the ranges most commonly published and tells you when a birth year sits close to a border.</p>
+        <form id="generationForm" novalidate>
+          <div class="tool-fields">
+            <div>
+              <label for="generationDob">Date of birth</label>
+              <input type="date" id="generationDob" min="1900-01-01" required />
+            </div>
+          </div>
+          <p class="error" id="generationError" role="alert"></p>
+          <div class="actions">
+            <button class="btn btn-primary" type="submit">Find my generation</button>
+          </div>
+        </form>
+        <div class="tool-result" id="generationResult" aria-live="polite">
+          <p class="weekday-big" id="generationHeadline">—</p>
+          <p id="generationDetail"></p>
+          <p class="tool-note">Two people born a year apart either side of a boundary usually grew up with almost identical technology, schooling and news — the label changes faster than real life does. Use generations for conversation and marketing context, never as a measure of a person.</p>
+        </div>
+      </div>
+
+      <!-- WEEK NUMBER FINDER -->
+      <div class="tool-card" id="tool-week-number">
+        <h3>Week number finder</h3>
+        <p class="hint">Find the ISO week number for any date — the system used in business calendars across Europe and in much of international planning, where weeks run Monday to Sunday and week 1 is the week containing the year&rsquo;s first Thursday. That rule means early January dates can belong to week 52 or 53 of the previous week-year: 1 January 2021, for instance, was in ISO week 53 of 2020.</p>
+        <form id="weekNumberForm" novalidate>
+          <div class="tool-fields">
+            <div>
+              <label for="weekNumberDate">Date</label>
+              <input type="date" id="weekNumberDate" min="1900-01-01" required />
+            </div>
+          </div>
+          <p class="error" id="weekNumberError" role="alert"></p>
+          <div class="actions">
+            <button class="btn btn-primary" type="submit">Find week number</button>
+          </div>
+        </form>
+        <div class="tool-result" id="weekNumberResult" aria-live="polite">
+          <p class="weekday-big" id="weekNumberHeadline">—</p>
+          <p id="weekNumberDetail"></p>
+          <p class="tool-note">The result also gives the day number within the year and the calendar quarter, which helps when a form, roster or project plan asks for &ldquo;week 34&rdquo; or &ldquo;Q3&rdquo; instead of a full date.</p>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -584,13 +706,17 @@
   <section class="block" id="guides">
     <p class="section-kicker">Guides</p>
     <h2>Guides to age, calendars and birthdays</h2>
-    <p>Short, practical reads that explain the ideas behind the calculators above — how exact age is worked out, why leap years exist, what your zodiac sign and birthstone are, which ages matter around the world, and how to find the weekday you were born on without a computer.</p>
+    <p>Practical reads that explain the ideas behind the calculators above — how exact age is worked out, why leap years exist, what your zodiac sign and birthstone are, which ages matter around the world, how age eligibility works in India, how school and government cut-off dates are applied, and how different countries count age.</p>
     <ul class="guide-toc">
       <li><a href="#guide-exact-age">How exact age is calculated</a></li>
       <li><a href="#guide-leap-years">Leap years explained</a></li>
       <li><a href="#guide-zodiac-birthstones">Zodiac signs &amp; birthstones</a></li>
       <li><a href="#guide-milestones">Age milestones around the world</a></li>
       <li><a href="#guide-weekday-born">Day of the week you were born</a></li>
+      <li><a href="#guide-age-eligibility-india">Age eligibility in India</a></li>
+      <li><a href="#guide-age-cutoff-dates">Age on a cut-off date</a></li>
+      <li><a href="#guide-school-admission-age">School admission age</a></li>
+      <li><a href="#guide-how-age-counted-world">How age is counted worldwide</a></li>
     </ul>
 
     <article class="guide-article" id="guide-exact-age">
@@ -712,6 +838,109 @@
       <h4>The 400-year calendar cycle</h4>
       <p>Here is the calendar fact that makes all of this work forever: the Gregorian calendar repeats exactly every 400 years. In 400 years there are exactly 146,097 days — 400 years of 365 days, plus 97 leap days (one every four years, minus three of the four century years). And 146,097 is exactly divisible by 7: it is 20,871 weeks, with no remainder. So the weekday pattern lines up perfectly at the end of each 400-year block: 1 January 2000 was a Saturday, 1 January 1600 was also a Saturday, and 1 January 2400 will be a Saturday too. The calendar on your phone, the finder on this page, and Zeller&rsquo;s nineteenth-century formula all agree because they are all counting the same endlessly repeating cycle.</p>
     </article>
+
+    <article class="guide-article" id="guide-age-eligibility-india">
+      <h3>Age eligibility in India: voting, driving, marriage, senior benefits and more</h3>
+      <p>Many of the most important dates in an Indian life are not birthdays themselves but the doors a birthday unlocks. At 16 a teenager may ride a small gearless two-wheeler; at 18 they can vote, drive a car and sign contracts as an adult; at 60 a whole set of senior-citizen concessions begins. Because each rule comes from a different law or department, the ages do not always line up, and a few are widely misunderstood. This guide collects the main thresholds in one place. It is general information, not legal advice — rules change, states differ, and the issuing authority&rsquo;s current notification always wins.</p>
+      <h4>The big thresholds at a glance</h4>
+      <table class="ref">
+        <thead><tr><th scope="col">Age</th><th scope="col">What generally becomes possible in India</th></tr></thead>
+        <tbody>
+          <tr><td>14</td><td>End of the free and compulsory education age band (6–14) under the Right to Education framework; minimum age for many forms of work, with hazardous work prohibited below 18.</td></tr>
+          <tr><td>16</td><td>Driving licence for a motorcycle without gears with engine capacity up to 50cc, subject to the usual tests and documents.</td></tr>
+          <tr><td>18</td><td>Voting in elections; driving licence for geared two-wheelers and light motor vehicles such as cars; legal adulthood for contracts; marriage for women; opening and operating many bank and investment accounts independently.</td></tr>
+          <tr><td>20</td><td>Driving licence for transport/commercial vehicles, with the additional conditions that category carries.</td></tr>
+          <tr><td>21</td><td>Marriage for men; minimum age for contesting many local-body elections.</td></tr>
+          <tr><td>25</td><td>Minimum age for election to the Lok Sabha and State Legislative Assemblies.</td></tr>
+          <tr><td>30</td><td>Minimum age for election to the Rajya Sabha and State Legislative Councils.</td></tr>
+          <tr><td>35</td><td>Minimum age for President, Vice-President and Governor.</td></tr>
+          <tr><td>60</td><td>Senior-citizen status for most concessions; retirement age for most central government employees; higher tax exemption threshold under the old income-tax regime.</td></tr>
+          <tr><td>80</td><td>&ldquo;Super senior citizen&rdquo; status for income-tax purposes, with a still higher exemption threshold under the old regime.</td></tr>
+        </tbody>
+      </table>
+      <h4>Voting: 18 on the qualifying date</h4>
+      <p>The voting age in India is 18, lowered from 21 by the 61st Constitutional Amendment in 1988. What matters is not simply being 18 on polling day: your name must be on the electoral roll, and eligibility is judged against qualifying dates during roll revision. In recent years the Election Commission has used multiple qualifying dates in a year (1 January, 1 April, 1 July and 1 October), so a person who turns 18 during the year usually has a chance to enrol before the next election rather than waiting a full year. If you are close to 18, use the <a href="#calculator">age calculator</a> with the &ldquo;Age on a date&rdquo; tab to check your exact age on the next qualifying date, then apply through the official voter services portal or your local election office.</p>
+      <h4>Driving: three different ages</h4>
+      <p>Driving ages confuse many families because there are three of them. A 16-year-old may obtain a licence for a gearless motorcycle of up to 50cc — in practice that means small mopeds, not most modern scooters, whose engines are larger. At 18, a person may be licensed for geared motorcycles and light motor vehicles, which covers ordinary cars. Transport vehicles — buses, trucks and other commercial categories — start at 20 and carry extra conditions. Every category still requires a learner&rsquo;s licence period, a driving test, and age proof. Riding before the legal age, or on a vehicle your licence does not cover, can void insurance and attract penalties for the vehicle owner as well as the rider, so the exact birthday matters: a licence cannot be issued even a day early.</p>
+      <h4>Marriage, alcohol and other state-level rules</h4>
+      <p>The legal marriage age is currently 21 for men and 18 for women. A bill to raise the women&rsquo;s age to 21 has been debated in Parliament but, unless and until it becomes law and is brought into force, the existing ages are the ones registrars apply. Alcohol is a state subject: the legal drinking age is 18 in some states, 21 in many, and 25 in a few, and some states prohibit sale altogether. Tobacco purchase is prohibited below 18 nationwide. Because these rules sit with different governments, always check the current position in your state rather than relying on a national summary — including this one.</p>
+      <h4>Documents with no minimum age</h4>
+      <p>Some essential documents have no minimum age at all, which surprises people. A PAN card can be issued to a minor (applied for by a parent or guardian), and children often need one for investments, bank accounts or property matters. A passport can be issued from birth; minors receive shorter-validity passports and need parental consent. Aadhaar enrolment is also possible for young children, with biometric updates required as they grow. For all of these, the date of birth on the supporting document — usually the birth certificate — is what gets recorded, so keeping that date consistent across documents saves years of correction requests later.</p>
+      <h4>Senior citizens: 60, and why it matters</h4>
+      <p>At 60, a person is treated as a senior citizen for most Indian concessions: priority and reserved seating in public transport, higher interest rates on many bank deposits, railway and airline concessions where offered, and a higher income-tax basic exemption under the old regime. Most central government employees retire at 60, though some services and posts retire at 62 or later, and state rules vary. At 80, &ldquo;super senior citizen&rdquo; status raises the tax threshold further. Banks and departments usually judge senior status by the date of birth in their records, so if a bank still shows an old or wrong birth date, correcting it before the 60th birthday is worthwhile.</p>
+      <p>The practical lesson is to treat each threshold as a date to plan around, not a surprise. Check exact age on the relevant date with the calculator, keep one consistent date of birth across your birth certificate, Aadhaar, PAN, school records and voter ID, and confirm the current rule with the issuing authority before you apply.</p>
+    </article>
+
+    <article class="guide-article" id="guide-age-cutoff-dates">
+      <h3>&ldquo;Age as on&rdquo; a cut-off date: how government forms and exams count age</h3>
+      <p>Almost every government job notification, entrance exam and admission form in India contains a line like &ldquo;Age limit: 18 to 27 years as on 1 January 2026&rdquo; or &ldquo;as on 1 August 2026&rdquo;. That short phrase decides thousands of applications every year, and it is also where many candidates quietly disqualify themselves — either by assuming their age on the exam day is what counts, or by rounding when the rules do not round. Understanding the cut-off convention takes five minutes and can save an entire application cycle.</p>
+      <h4>What &ldquo;as on&rdquo; means</h4>
+      <p>&ldquo;Age as on 1 January 2026&rdquo; means: calculate the candidate&rsquo;s completed age on that exact date, whatever their age is when they fill the form, sit the exam or join. If the limit is &ldquo;not more than 27 years as on 1 January 2026&rdquo;, a candidate who is 27 years and 11 months old on that date is over the limit if the rule means completed age must be 27 or less with no extra days — but many notifications phrase it as a date-of-birth window instead, such as &ldquo;born not earlier than 2 January 1999 and not later than 1 January 2008&rdquo;. The date-of-birth window is the clearest version because there is nothing to interpret: your birth date either falls inside it or it does not. When a notification gives both, the birth-date window is the one to trust.</p>
+      <h4>Completed years only — no rounding</h4>
+      <p>Age for eligibility is counted in completed years. A candidate who is 17 years, 11 months and 29 days old on the cut-off date is 17, not &ldquo;almost 18&rdquo;, and does not meet a minimum age of 18. Equally, being one day past a maximum age is still past it. There is no grace day unless the notification explicitly grants one. This is why the exact-age method on this page — completed years, then months, then days — matches how eligibility is judged: use the &ldquo;Age on a date&rdquo; tab, enter your date of birth and the cut-off date, and read the completed years.</p>
+      <h4>A worked example</h4>
+      <p>Suppose a post requires candidates to be at least 18 and not more than 27 years old as on 1 August 2026. A candidate born on 2 August 2008 turns 18 on 2 August 2026 — one day after the cut-off — so on 1 August they are still 17 and not eligible this cycle, however close it feels. A candidate born on 1 August 1999 turns exactly 27 on the cut-off date: they have completed 27 years, which is within &ldquo;not more than 27&rdquo; as most notifications apply it, but if the same notice also says &ldquo;born not earlier than 2 August 1999&rdquo;, they fall outside by one day. That apparent contradiction is exactly why you should always look for the birth-date window and follow it literally.</p>
+      <h4>Age relaxation</h4>
+      <p>Many recruitments relax the upper age limit for reserved categories and special groups — commonly a few years for OBC candidates and more for SC/ST candidates in central government recruitment, with separate provisions for ex-servicemen, persons with disabilities, widows and departmental candidates. The size of the relaxation and the categories covered differ between the Centre, states, banks, railways, defence and public-sector undertakings, and some posts have no relaxation at all. Relaxation normally applies only to the upper limit, not the minimum age, and it is applied on the same cut-off date. Never assume a relaxation from a previous advertisement applies to a new one; read the current notification&rsquo;s age section in full, including the footnotes.</p>
+      <h4>Which date of birth counts?</h4>
+      <p>For most Indian recruitments, the date of birth recorded in the matriculation (Class 10) certificate is treated as final, even if Aadhaar or another document shows something different. Candidates whose documents disagree with each other face rejection at document verification, sometimes after clearing every exam stage. The safe approach is to decide early which date is correct, get the incorrect documents corrected through their official processes, and then use that one date everywhere — application form, admit card, and every ID you carry to the exam hall. Changing a date of birth after selection is generally not permitted.</p>
+      <h4>A five-minute checklist before you apply</h4>
+      <ul>
+        <li>Find the cut-off date (&ldquo;age as on …&rdquo;) and any date-of-birth window in the notification.</li>
+        <li>Calculate your completed age on that date — the &ldquo;Age on a date&rdquo; tab on this page does it exactly.</li>
+        <li>Check the minimum and maximum separately; relaxation usually helps only with the maximum.</li>
+        <li>Confirm the date of birth on your Class 10 certificate matches what you type into the form.</li>
+        <li>If you fall outside by days, check whether the next cycle&rsquo;s cut-off will include you, and plan preparation accordingly instead of applying ineligibly.</li>
+      </ul>
+      <p>Age rules feel harsh because a single day can decide a year of waiting. But they are at least predictable: the cut-off date is published in advance, the arithmetic is exact, and five careful minutes before applying beats a rejection letter after the exam.</p>
+    </article>
+
+    <article class="guide-article" id="guide-school-admission-age">
+      <h3>School admission age in India: cut-off dates, Class 1 age and what parents should check</h3>
+      <p>Few questions bring parents to an age calculator more often than this one: &ldquo;My child turns six in May — can they join Class 1 this year, or must they wait?&rdquo; The honest answer is that India does not have one single national cut-off date for school admission. The National Education Policy recommends that children enter the foundational stage at age 3 and Class 1 at age 6, but states, boards and individual schools set the actual cut-off date — commonly 31 March or 1 April of the admission year, and in some places a later date such as 30 September or 31 December. A child who qualifies in one state or school may be asked to wait in another.</p>
+      <h4>The usual pattern</h4>
+      <p>In most Indian schools the ladder looks like this, judged on the school&rsquo;s cut-off date: nursery or pre-primary entry around age 3, kindergarten years at 4 and 5, and Class 1 at 6. The Right to Education framework covers free and compulsory education for children aged 6 to 14, which anchors Class 1 at six. Some schools allow a small relaxation of a few months, others apply the cut-off strictly, and a few admit younger children into Class 1 only to have them repeat a year later when board registration rules catch up. Because the consequences land on the child, the school&rsquo;s written admission policy for the current session is the document that matters — ask for it, or find it on the school&rsquo;s website, before assuming.</p>
+      <h4>How the cut-off arithmetic works</h4>
+      <p>Take a school that requires a child to have completed 6 years as on 31 March 2026 for Class 1 admission in the 2026–27 session. A child born on 15 March 2020 is 6 years and about two weeks old on the cut-off date and qualifies. A child born on 15 April 2020 is still 5 on 31 March — by only a fortnight — and under a strict rule must wait a year, joining Class 1 in 2027 at nearly seven. That one-month difference in birth date becomes a full year&rsquo;s difference in schooling, which is why parents of children born just after a cut-off feel the rule so sharply. Use the &ldquo;Age on a date&rdquo; tab: enter the child&rsquo;s date of birth and the school&rsquo;s cut-off date, and the completed years tell you where you stand.</p>
+      <h4>Is older or younger in class better?</h4>
+      <p>Parents often ask whether to push for early admission or hold a child back. Research on relative age in class generally finds that the youngest children in a cohort can face small disadvantages in early academic confidence, sports selection and teacher expectations, simply because a year is a large fraction of a six-year-old&rsquo;s life — while the oldest children sometimes get bored if the work is too easy. These are averages, not destinies: temperament, language exposure, preschool experience and the school&rsquo;s teaching matter far more for an individual child. If your child is near the cut-off either way, a conversation with the school about readiness — sitting through a class, holding a pencil, following instructions, playing with peers — is worth more than the calendar alone.</p>
+      <h4>Documents and the date-of-birth trap</h4>
+      <p>Schools typically ask for the child&rsquo;s birth certificate, and the date on it follows the child through every later record: school leaving certificate, board registration in Class 9 and 10, and eventually the matriculation certificate that government recruitments treat as final proof of age. An error or a &ldquo;adjusted&rdquo; date entered at nursery admission can therefore surface fifteen years later during a job application. Register the birth accurately, keep the certificate safe, and make sure the school copies the date correctly onto its records — check the first report card and the school&rsquo;s student profile, not just the admission form.</p>
+      <h4>Moving states or boards</h4>
+      <p>Families who move between states sometimes discover that a child who was correctly placed in one system is a year young or old for the new school&rsquo;s cut-off. Most schools handle this with a transfer certificate and a placement discussion rather than forcing a repeat year, especially after the early classes, but it is smoother if you carry the previous school&rsquo;s records and ask about placement before the session begins. Board examination registration later applies its own minimum-age expectations for Class 10, which is another reason schools resist admitting very young children into Class 1.</p>
+      <h4>Parent checklist</h4>
+      <ul>
+        <li>Find the school&rsquo;s cut-off date and minimum age for the class and session you want, in writing.</li>
+        <li>Calculate your child&rsquo;s completed age on that cut-off date with the calculator above.</li>
+        <li>Ask whether any relaxation exists, and get the answer from the admission office, not from other parents.</li>
+        <li>Check the birth certificate date matches every form you submit.</li>
+        <li>If your child just misses the cut-off, ask what the school recommends for the waiting year — a good preschool year usually beats a forced early start.</li>
+      </ul>
+      <p>Admission age rules exist to keep classes of children at roughly the same developmental stage. Work with the cut-off you are given, keep the documents clean, and remember that starting a year later is a scheduling difference, not a verdict on your child.</p>
+    </article>
+
+    <article class="guide-article" id="guide-how-age-counted-world">
+      <h3>How age is counted around the world: Korean age, nominal age and legal birthdays</h3>
+      <p>Ask a room of people from different countries how old they are and most will give the same kind of answer: completed years since birth. But that convention, obvious as it feels, is not universal in history or in law. Some cultures have counted a newborn as one year old, some add a year to everyone on New Year&rsquo;s Day, and some legal systems deem you to reach an age the day before your birthday. If you have ever been confused by a Korean drama character&rsquo;s age, or wondered why a form abroad produced a different number from your calculator, this guide explains the main systems.</p>
+      <h4>International age: completed years</h4>
+      <p>The system used by this calculator — and by passports, the United Nations and most legal systems — counts completed years. You are 0 at birth, turn 1 on your first birthday, and stay that age until the next birthday. It is sometimes called &ldquo;international age&rdquo; in East Asia precisely because it needed distinguishing from the traditional local count. Months and days can be added for exactness, as this page does, but the year figure only changes on the birthday itself.</p>
+      <h4>Traditional Korean age and the 2023 change</h4>
+      <p>South Korea long used a different count in everyday life: a baby was considered one year old at birth, and everyone gained a year together on 1 January. Under that system a baby born on 31 December could be &ldquo;two years old&rdquo; the very next day, and a person&rsquo;s Korean age was typically one or two years higher than their international age. The system shaped social life — age determines honorifics and seniority in Korea — but it also caused confusion in contracts, medical records and eligibility rules, where international age was often used instead. In June 2023, South Korea standardised on international age for official and legal purposes, so documents and laws now count completed years as most of the world does, even though the traditional count still appears in conversation, especially among older generations.</p>
+      <h4>Nominal age in China and elsewhere</h4>
+      <p>Traditional Chinese age reckoning, sometimes called nominal age, similarly counted a newborn as one and added a year at Lunar New Year rather than on the birthday. It survives in some cultural and astrological contexts, while official documents in China use completed years. Variations of the same idea — age counted by calendar years touched rather than years completed — appeared in several East and Southeast Asian societies. The underlying logic is not foolish: it answers &ldquo;in how many calendar years has this person lived?&rdquo; rather than &ldquo;how many full years have passed?&rdquo; Both are coherent; they simply measure different things.</p>
+      <h4>Legal birthdays: reaching an age a day early</h4>
+      <p>Even within the completed-years system, law sometimes bends the moment of turning older. Under old English common law, a person was deemed to attain an age at the first moment of the day before their birthday — a rule that mattered for inheritance and coming of age, and that still echoes in some statutes. Japan has a similar provision: for legal purposes, age increments on the day before the birthday, which is why Japanese election and school rules can treat someone as 18 or 6 slightly earlier than a naive birthday calculation suggests. Most modern everyday systems ignore these refinements, but if an official abroad tells you that you qualify a day earlier than your calculator says, this is often why.</p>
+      <h4>Calendars that move the birthday</h4>
+      <p>Age also depends on which calendar the birthday is recorded in. People whose birthdays are celebrated by the lunar or lunisolar calendar — Lunar New Year babies, or those marking birthdays by the Hijri calendar — see the Gregorian date of their birthday move each year, and a Hijri year of about 354 days means age in Hijri years grows faster than age in Gregorian years: someone who is 30 in Gregorian years is about 31 in Hijri years. Official documents almost everywhere convert to the Gregorian date, which is why the date on a passport, not the festival date, decides eligibility.</p>
+      <h4>Which age should you use?</h4>
+      <ul>
+        <li><strong>Forms, exams, visas, insurance:</strong> completed years on the stated date — the method this calculator uses.</li>
+        <li><strong>Conversation in Korea or with older relatives in East Asia:</strong> be ready for a number one or two higher than international age, and ask which system they mean.</li>
+        <li><strong>Religious or cultural birthdays:</strong> celebrate by your calendar, but keep the Gregorian birth date for documents.</li>
+        <li><strong>Near a legal threshold abroad:</strong> check whether that country deems you to reach the age on the birthday itself or the day before.</li>
+      </ul>
+      <p>Age feels like a fact of nature, but it is really a counting convention laid over astronomy. Once you know which convention a person or a form is using, the disagreements disappear — and the arithmetic, as ever, is the easy part.</p>
+    </article>
   </section>
 
   <!-- FAQ -->
@@ -772,6 +1001,46 @@
       <div class="answer"><p>Yes. The site is designed to work on phones, tablets and computers. All tools — the age calculator, birthday countdown, leap year checker and day of the week finder — work in a mobile browser with no app to install and no sign-up.</p></div>
     </details>
     <details class="faq">
+      <summary>How do I calculate the age difference between two people?</summary>
+      <div class="answer"><p>Use the Age difference calculator in the More date tools section. Enter both dates of birth and it shows who is older and the exact gap in years, months and days, plus the total number of days between the two birth dates. The gap never changes as both people grow older.</p></div>
+    </details>
+    <details class="faq">
+      <summary>How many days are there between two dates?</summary>
+      <div class="answer"><p>Use the Days between dates calculator in the More date tools section. It gives the plain difference in days, the inclusive count with both the first and last day included, complete weeks, and the number of Monday-to-Friday weekdays inside the range. For example, 1 January 2026 to 31 January 2026 is 30 days apart, or 31 days counted inclusively.</p></div>
+    </details>
+    <details class="faq">
+      <summary>What is the difference between inclusive and exclusive day counting?</summary>
+      <div class="answer"><p>Exclusive counting measures the distance between two dates: from 1 January to 2 January is 1 day. Inclusive counting counts both endpoints as well: the same span is 2 days. Hotels, event organisers and some contracts count inclusively, while countdowns and deadlines usually use the plain difference. The Days between dates tool shows both so you can pick the one your situation needs.</p></div>
+    </details>
+    <details class="faq">
+      <summary>Which generation am I if I was born in 1995?</summary>
+      <div class="answer"><p>Someone born in 1995 is generally classed as a Millennial, using the commonly published range of 1981 to 1996. Generation Z is usually counted from 1997. Boundaries vary slightly between researchers, so people born within a year of a border may see both labels used. The Generation finder in the More date tools section shows the range it uses.</p></div>
+    </details>
+    <details class="faq">
+      <summary>What are the generation year ranges?</summary>
+      <div class="answer"><p>The ranges most commonly published are: Silent Generation 1928–1945, Baby Boomers 1946–1964, Generation X 1965–1980, Millennials 1981–1996, Generation Z 1997–2012, Generation Alpha from about 2013, and Generation Beta from about 2025. These are social labels, not official categories, and different researchers shift the borders by a year or two.</p></div>
+    </details>
+    <details class="faq">
+      <summary>How do I find the week number of a date?</summary>
+      <div class="answer"><p>Use the Week number finder in the More date tools section. It uses the ISO system, where weeks run Monday to Sunday and week 1 contains the first Thursday of the year. Because of that rule, 1 January 2021 falls in ISO week 53 of 2020. The tool also shows the day number within the year and the calendar quarter.</p></div>
+    </details>
+    <details class="faq">
+      <summary>What is the legal age for voting and driving in India?</summary>
+      <div class="answer"><p>Voting age in India is 18, judged against the electoral roll qualifying dates. For driving, a licence for a gearless motorcycle up to 50cc is possible at 16, geared two-wheelers and cars at 18, and transport vehicles at 20, each with tests and documents. The guide to age eligibility in India on this page lists the main age thresholds, but always confirm the current rule with the issuing authority.</p></div>
+    </details>
+    <details class="faq">
+      <summary>What does 'age as on 1 January' mean on a government form?</summary>
+      <div class="answer"><p>It means your completed age is calculated on that exact cut-off date, not on the day you apply or sit the exam. If you turn 18 one day after the cut-off, you are still 17 for that application. Many notifications also give a date-of-birth window, which is the clearest test: your birth date must fall inside it. Use the Age on a date tab to check your completed age on any cut-off date.</p></div>
+    </details>
+    <details class="faq">
+      <summary>What age should a child be for Class 1 admission in India?</summary>
+      <div class="answer"><p>The National Education Policy recommends Class 1 at age 6, but the actual cut-off date is set by states, boards and schools — commonly 31 March or 1 April of the admission year, sometimes later. A child must usually have completed 6 years on that cut-off date. Check the school's written admission policy, then calculate your child's completed age on its cut-off date with the Age on a date tab.</p></div>
+    </details>
+    <details class="faq">
+      <summary>Why was Korean age different from international age?</summary>
+      <div class="answer"><p>Traditional Korean age counted a baby as one year old at birth and added a year to everyone on 1 January, so it ran one or two years ahead of completed-years age. South Korea standardised on international age — completed years since birth — for official and legal purposes in June 2023, though the traditional count is still heard in everyday conversation.</p></div>
+    </details>
+    <details class="faq">
       <summary>What age milestones does the calculator show?</summary>
       <div class="answer"><p>After you calculate your age, the result shows your next milestone birthday from this list: 18, 21, 25, 30, 40, 50, 60, 65, 70, 75, 80, 90 and 100 years, with the date it falls on. The guide to <a href="#guide-milestones">age milestones around the world</a> explains what those ages mean — for voting, driving, drinking and retirement — in different countries.</p></div>
     </details>
@@ -783,8 +1052,8 @@
     <h2>About this age calculator</h2>
     <p>This site exists for one simple job: answering &ldquo;how old am I, exactly?&rdquo; without a sign-up, a download, or a page full of distractions. It was built as a free, static tool — the whole calculation happens in your browser, so it works on a phone, a tablet or a computer, and it works the same way every time you open it.</p>
     <p>Alongside the exact age, it shows the totals people usually want next: days lived, weeks lived, the next birthday, the weekday you were born on, and your zodiac sign and birthstone. The &ldquo;Age on a date&rdquo; and &ldquo;Date difference&rdquo; tabs cover the two follow-up questions that come up most often — how old someone was on a particular date, and how much time passed between two dates.</p>
-    <p>The <a href="#tools">More date tools</a> section adds three standalone tools that use the same calendar maths. The <strong>Birthday countdown</strong> ticks down live, second by second, to your next birthday and tells you the age you will turn. The <strong>Leap year checker</strong> tests any year against the full Gregorian rules — divisible by 4, except century years, which must be divisible by 400 — and shows the leap years before and after it. The <strong>Day of the week finder</strong> gives the weekday for any date from 1900 onwards, written out in full. Together with the main calculator, they cover almost every everyday question people ask about dates and ages.</p>
-    <p>The <a href="#guides">Guides</a> section explains the ideas behind the numbers in depth. There are five full-length guides: how exact age is calculated, with the borrowing method and a worked example; leap years explained, from the Earth&rsquo;s orbit to the Gregorian reform of 1582; zodiac signs and birthstones by month, including the Chinese zodiac cycle; age milestones around the world, covering voting, driving, drinking and retirement ages and coming-of-age traditions; and how to find the day of the week you were born, including Zeller&rsquo;s congruence in plain words. They are written to be genuinely useful — for checking a form, settling a family question, helping with homework, or simply satisfying curiosity.</p>
+    <p>The <a href="#tools">More date tools</a> section adds seven standalone tools that use the same calendar maths. The <strong>Birthday countdown</strong> ticks down live, second by second, to your next birthday and tells you the age you will turn. The <strong>Leap year checker</strong> tests any year against the full Gregorian rules — divisible by 4, except century years, which must be divisible by 400 — and shows the leap years before and after it. The <strong>Day of the week finder</strong> gives the weekday for any date from 1900 onwards, written out in full. The <strong>Age difference calculator</strong> compares two birth dates, the <strong>Days between dates</strong> tool counts plain, inclusive and weekday totals, the <strong>Generation finder</strong> names the generation a birth year belongs to, and the <strong>Week number finder</strong> gives the ISO week, day-of-year and quarter for any date. Together with the main calculator, they cover almost every everyday question people ask about dates and ages.</p>
+    <p>The <a href="#guides">Guides</a> section explains the ideas behind the numbers in depth. There are nine full-length guides: how exact age is calculated, with the borrowing method and a worked example; leap years explained, from the Earth&rsquo;s orbit to the Gregorian reform of 1582; zodiac signs and birthstones by month, including the Chinese zodiac cycle; age milestones around the world, covering voting, driving, drinking and retirement ages and coming-of-age traditions; how to find the day of the week you were born, including Zeller&rsquo;s congruence in plain words; age eligibility in India, from voting and driving to senior-citizen benefits; how &ldquo;age as on&rdquo; cut-off dates work on government forms and exams; school admission age and Class 1 cut-offs; and how age is counted around the world, including the Korean age change. They are written to be genuinely useful — for checking a form, settling a family question, helping with homework, or simply satisfying curiosity.</p>
     <p>This site is for anyone who needs a date answer they can trust: parents checking a child&rsquo;s age for school admission, students and teachers working through calendar questions, HR and office staff verifying ages on forms, families planning birthdays and anniversaries, and anyone who has ever wondered how many days they have been alive. Every tool is free, works on phones as well as computers, and needs no account.</p>
     <p>The site is maintained and updated by its owner: calculations are checked against known reference dates (for example, 1 January 2000 was a Saturday, and 2000 was a leap year while 1900 was not), the guides are reviewed for accuracy, and corrections sent in by visitors are acted on. If a guide or tool ever falls out of date — for instance, when a country changes a legal age — it will be revised here.</p>
     <p>The site is run by Faraz Alam. If you spot a calculation that looks wrong, or something on this page could be clearer, please use the <a href="#contact">contact form</a> below and say what date you entered and what you expected — that makes it possible to check and fix.</p>
@@ -1244,6 +1513,161 @@
       var verb = midnight(d).getTime()===today.getTime() ? "is" : (d<today ? "was" : "will be");
       $("weekdayFull").innerHTML = "<strong>"+longDate(d)+"</strong> — that date "+verb+" a <strong>"+weekday+"</strong>.";
       $("weekdayResult").classList.add("show");
+    });
+  }
+
+
+  /* ---- Additional date tools ---- */
+  function totalDaysBetween(a,b){ return Math.round((midnight(b)-midnight(a))/86400000); }
+  function plural(n,word){ return fmt.format(n)+" "+word+(n===1?"":"s"); }
+  function validToolDate(input, err, label, allowFuture){
+    var d = parseDateInput(input.value);
+    if(!d){ showError(err,"Please enter "+label+"."); return null; }
+    if(d.getFullYear()<1900){ showError(err,"Please enter a date from 1900 onwards."); return null; }
+    if(!allowFuture && d>today){ showError(err,"That date is in the future. Please enter a date up to today."); return null; }
+    hideError(err);
+    return d;
+  }
+
+  /* Age difference calculator */
+  var ageDiffForm = $("ageDiffForm");
+  if(ageDiffForm){
+    $("ageDiffDob1").max = formatLocalDate(today);
+    $("ageDiffDob2").max = formatLocalDate(today);
+    ageDiffForm.addEventListener("submit", function(e){
+      e.preventDefault();
+      var err = $("ageDiffError");
+      var d1 = validToolDate($("ageDiffDob1"), err, "the first date of birth", false);
+      if(!d1) return;
+      var d2 = validToolDate($("ageDiffDob2"), err, "the second date of birth", false);
+      if(!d2) return;
+      var gapDays = Math.abs(totalDaysBetween(d1,d2));
+      if(gapDays===0){
+        $("ageDiffHeadline").textContent = "Exactly the same age";
+        $("ageDiffDetail").innerHTML = "Both people were born on <strong>"+shortDate(d1)+"</strong>, so there is no age difference at all.";
+      } else {
+        var older = d1<d2 ? d1 : d2;
+        var younger = d1<d2 ? d2 : d1;
+        var who = d1<d2 ? "The first person" : "The second person";
+        var parts = calcAgeFromDob(older, younger);
+        var bits = [];
+        if(parts.years) bits.push(plural(parts.years,"year"));
+        if(parts.months) bits.push(plural(parts.months,"month"));
+        if(parts.days || !bits.length) bits.push(plural(parts.days,"day"));
+        $("ageDiffHeadline").textContent = bits.join(", ")+" apart";
+        $("ageDiffDetail").innerHTML = "<strong>"+who+"</strong> (born "+shortDate(older)+") is older than the other (born "+shortDate(younger)+") by <strong>"+bits.join(", ")+"</strong> — a total gap of <strong>"+plural(gapDays,"day")+"</strong>, or about "+plural(Math.floor(gapDays/7),"week")+(gapDays%7 ? " and "+plural(gapDays%7,"day") : "")+".";
+      }
+      $("ageDiffResult").classList.add("show");
+    });
+  }
+
+  /* Days between dates */
+  var daysBetweenForm = $("daysBetweenForm");
+  if(daysBetweenForm){
+    daysBetweenForm.addEventListener("submit", function(e){
+      e.preventDefault();
+      var err = $("daysBetweenError");
+      var start = validToolDate($("daysStart"), err, "a start date", true);
+      if(!start) return;
+      var end = validToolDate($("daysEnd"), err, "an end date", true);
+      if(!end) return;
+      var reversed = end<start;
+      var a = reversed ? end : start;
+      var b = reversed ? start : end;
+      var diff = totalDaysBetween(a,b);
+      var inclusive = diff+1;
+      var weekdays = 0;
+      for(var i=0;i<inclusive;i++){
+        var wd = new Date(a.getFullYear(), a.getMonth(), a.getDate()+i).getDay();
+        if(wd>=1 && wd<=5) weekdays++;
+      }
+      var parts = calcAgeParts(a,b);
+      var calBits = [];
+      if(parts.years) calBits.push(plural(parts.years,"year"));
+      if(parts.months) calBits.push(plural(parts.months,"month"));
+      if(parts.days || !calBits.length) calBits.push(plural(parts.days,"day"));
+      $("daysBetweenHeadline").textContent = plural(diff,"day")+" apart";
+      $("daysBetweenDetail").innerHTML =
+        "From <strong>"+shortDate(a)+"</strong> to <strong>"+shortDate(b)+"</strong> is <strong>"+plural(diff,"day")+"</strong>"+
+        " ("+calBits.join(", ")+" on the calendar), or <strong>"+plural(inclusive,"day")+"</strong> counting both the first and last day. "+
+        "That is "+plural(Math.floor(diff/7),"complete week")+(diff%7 ? " and "+plural(diff%7,"day") : "")+
+        ", and the inclusive range contains <strong>"+plural(weekdays,"weekday")+"</strong> (Monday to Friday) and "+plural(inclusive-weekdays,"weekend day")+"."+
+        (reversed ? " Note: you entered the later date first, so the count is shown from the earlier date to the later one." : "");
+      $("daysBetweenResult").classList.add("show");
+    });
+  }
+
+  /* Generation finder */
+  var generations = [
+    {name:"the Greatest Generation", from:1901, to:1927, note:"the generation that came of age during the Great Depression and the Second World War"},
+    {name:"the Silent Generation", from:1928, to:1945, note:"born between the Great Depression and the end of the Second World War"},
+    {name:"the Baby Boomer generation", from:1946, to:1964, note:"born in the post-war baby boom, when birth rates rose sharply in many countries"},
+    {name:"Generation X", from:1965, to:1980, note:"the first generation to grow up with home computers arriving during childhood or adolescence"},
+    {name:"the Millennial generation", from:1981, to:1996, note:"the generation that came of age around the turn of the millennium and the rise of the internet"},
+    {name:"Generation Z", from:1997, to:2012, note:"the first generation to grow up with smartphones and social media as everyday tools"},
+    {name:"Generation Alpha", from:2013, to:2024, note:"the first generation born entirely in the twenty-first century, growing up with tablets, streaming and voice assistants"},
+    {name:"Generation Beta", from:2025, to:2100, note:"the newest named cohort, whose childhood will be shaped by artificial intelligence in everyday life"}
+  ];
+  var generationForm = $("generationForm");
+  if(generationForm){
+    generationForm.addEventListener("submit", function(e){
+      e.preventDefault();
+      var err = $("generationError");
+      var dob = validToolDate($("generationDob"), err, "a date of birth", true);
+      if(!dob) return;
+      var y = dob.getFullYear();
+      var gen = null;
+      for(var i=0;i<generations.length;i++){
+        if(y>=generations[i].from && y<=generations[i].to){ gen = generations[i]; break; }
+      }
+      if(!gen){
+        $("generationHeadline").textContent = "Before the named generations";
+        $("generationDetail").innerHTML = "A birth year of <strong>"+y+"</strong> falls before the commonly used generation ranges, which begin with the Greatest Generation in 1901.";
+      } else {
+        var range = gen.to>=2100 ? gen.from+" onwards" : gen.from+"–"+gen.to;
+        var border = (y===gen.from || y===gen.to)
+          ? " That birth year sits right on a boundary, so some researchers place it in the neighbouring generation instead."
+          : "";
+        var turning = today.getFullYear()-y;
+        var ageLine = dob>today
+          ? "That birth date is in the future."
+          : "Someone born then turns <strong>"+turning+"</strong> in "+today.getFullYear()+".";
+        $("generationHeadline").textContent = gen.name.replace(/^the /,"").replace(/^./,function(c){return c.toUpperCase();});
+        $("generationDetail").innerHTML = "Born on <strong>"+shortDate(dob)+"</strong>, that birth year belongs to <strong>"+gen.name+"</strong> (commonly counted as "+range+") — "+gen.note+". "+ageLine+border;
+      }
+      $("generationResult").classList.add("show");
+    });
+  }
+
+  /* Week number finder (ISO 8601) */
+  function isoWeek(d){
+    var date = new Date(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()));
+    var dayNum = (date.getUTCDay()+6)%7; /* Monday=0 */
+    date.setUTCDate(date.getUTCDate()-dayNum+3); /* Thursday of this week */
+    var weekYear = date.getUTCFullYear();
+    var firstThursday = new Date(Date.UTC(weekYear,0,4));
+    var fDayNum = (firstThursday.getUTCDay()+6)%7;
+    firstThursday.setUTCDate(firstThursday.getUTCDate()-fDayNum+3);
+    var week = 1+Math.round((date-firstThursday)/(7*86400000));
+    return {week:week, weekYear:weekYear};
+  }
+  var weekNumberForm = $("weekNumberForm");
+  if(weekNumberForm){
+    weekNumberForm.addEventListener("submit", function(e){
+      e.preventDefault();
+      var err = $("weekNumberError");
+      var d = validToolDate($("weekNumberDate"), err, "a date", true);
+      if(!d) return;
+      var iso = isoWeek(d);
+      var jan1 = new Date(d.getFullYear(),0,1);
+      var dayOfYear = totalDaysBetween(jan1,d)+1;
+      var yearDays = isLeap(d.getFullYear()) ? 366 : 365;
+      var quarter = Math.floor(d.getMonth()/3)+1;
+      $("weekNumberHeadline").textContent = "Week "+iso.week+" of "+iso.weekYear;
+      $("weekNumberDetail").innerHTML = "<strong>"+longDate(d)+"</strong> falls in <strong>ISO week "+iso.week+"</strong> of week-year <strong>"+iso.weekYear+"</strong>"+
+        (iso.weekYear!==d.getFullYear() ? " — note the week-year differs from the calendar year, which happens for dates near New Year" : "")+
+        ". It is day <strong>"+dayOfYear+"</strong> of "+d.getFullYear()+" ("+plural(yearDays-dayOfYear,"day")+" left in the year after it) and sits in calendar quarter <strong>Q"+quarter+"</strong>.";
+      $("weekNumberResult").classList.add("show");
     });
   }
 
